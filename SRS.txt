@@ -1,0 +1,1 @@
+REQ-002 [total]: For integer amount, return amount plus 6.
